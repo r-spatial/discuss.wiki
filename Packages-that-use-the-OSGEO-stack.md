@@ -1,4 +1,4 @@
-R packages that need/use GDAL, GEOS, PROJ, and/or liblwgeom
+R CRAN packages that need/use GDAL, GEOS, PROJ, and/or liblwgeom
 
 * rgdal: GDAL, GEOS; sets GDAL_DATA and PROJ_LIB env variables
 * rgeos: GEOS
