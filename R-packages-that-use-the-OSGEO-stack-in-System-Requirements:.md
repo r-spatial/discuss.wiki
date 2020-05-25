@@ -15,6 +15,7 @@ R CRAN packages that need/use GDAL, GEOS and/or PROJ, alphabetically:
 * sen2r: GDAL, PROJ, GEOS
 * sf: GDAL, GEOS, PROJ **
 * terra: GDAL, GEOS, PROJ
+* uFTIR: GDAL, PROJ
 * vapour: GDAL, PROJ
 
 
