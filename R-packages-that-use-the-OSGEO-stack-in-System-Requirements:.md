@@ -1,6 +1,6 @@
 Please edit this list if it is incomplete/incorrect.
 
-R CRAN packages that need/use GDAL, GEOS and/or PROJ, alphabetically:
+R CRAN packages that need/use GDAL, GEOS and/or PROJ for installation (compilation), alphabetically:
 
 * apcf: GDAL (>= 2.0.1), GEOS (>= 3.4.0)
 * exactextractr: GEOS (>= 3.5.0)
