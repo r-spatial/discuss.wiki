@@ -11,12 +11,9 @@ R CRAN packages that need/use GDAL, GEOS and/or PROJ for installation (compilati
 * MODIStsp: GDAL, PROJ
 * PROJ: PROJ (>= 6)
 * proj4: PROJ (but ships with the library; not updated to PROJ >= 5)
-* rgdal: GDAL, PROJ; ** (archived from CRAN)
+* rgdal: GDAL, PROJ (archived from CRAN)
 * rgeos: GEOS (archived from CRAN)
-* sf: GDAL, GEOS, PROJ **
+* sf: GDAL, GEOS, PROJ
 * terra: GDAL, GEOS, PROJ
 * uFTIR: GDAL, PROJ
 * vapour: GDAL, PROJ
-
-
-** : sets GDAL_DATA and PROJ_LIB env variables in windows or OSX binaries, PROJ_LIB only for PROJ < 5 otherwise using `proj_context_set_search_paths()` C API.
