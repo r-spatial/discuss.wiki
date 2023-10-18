@@ -6,6 +6,7 @@ R CRAN packages that need/use GDAL, GEOS and/or PROJ for installation (compilati
 * exactextractr: GEOS (>= 3.5.0)
 * gdalcubes: GDAL, PROJ
 * gdalraster: GDAL, PROJ
+* geos: GEOS (includes the GEOS library sources)
 * landsepi: GDAL >= 1.11 
 * lwgeom: GEOS, PROJ (liblwgeom is part of the package); depends on system files in `sf`
 * MODIStsp: GDAL, PROJ
