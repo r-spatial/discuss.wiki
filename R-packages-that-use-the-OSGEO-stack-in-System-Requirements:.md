@@ -12,8 +12,8 @@ R CRAN packages that need/use GDAL, GEOS and/or PROJ for installation (compilati
 * MODIStsp: GDAL, PROJ
 * PROJ: PROJ (>= 6)
 * proj4: PROJ (but ships with the library; not updated to PROJ >= 5)
-* rgdal: GDAL, PROJ (archived from CRAN)
-* rgeos: GEOS (archived from CRAN)
+* rgdal: GDAL, PROJ ([archived from CRAN](https://github.com/r-spatial/evolution))
+* rgeos: GEOS ([archived from CRAN](https://github.com/r-spatial/evolution))
 * sf: GDAL, GEOS, PROJ
 * terra: GDAL, GEOS, PROJ
 * uFTIR: GDAL, PROJ
